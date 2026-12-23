@@ -1,0 +1,815 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/
+Subject: Career Guidance and Information Portal
+Date: Wed, 23 Dec 2026 05:58:49 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--IK9TOcSymAW1DTQw4nLPTIUrKAiNpJBsmaBbGfMu81----"
+
+
+------MultipartBoundary--IK9TOcSymAW1DTQw4nLPTIUrKAiNpJBsmaBbGfMu81----
+Content-Type: text/html
+Content-ID: <frame-CE63E1289DE8E4B8A1A5E1E24FF827B0@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Career Guidance and Information Portal - explore careers, take the assessment, follow roadmaps and find courses.">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Career Guidance and Information Portal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d4ed8'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/style.css">
+</head>
+<body>
+  <a class="skip-link" href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#main">Skip to content</a>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#home" class="brand" data-view="home">
+        <span class="brand-logo" aria-hidden="true">🎓</span>
+        <span class="brand-text">Career<strong>Guide</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="navLinks" aria-label="Main navigation">
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#home" data-view="home" class="active">Home</a>
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#guidance" data-view="guidance">Guidance</a>
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#assessment" data-view="assessment">Assessment</a>
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#careers" data-view="careers">Careers</a>
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#resources" data-view="resources">Learning</a>
+        <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#dashboard" data-view="dashboard">Dashboard <span class="badge" id="favBadge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  
+
+  <main id="main">
+
+    <!-- ===== HOME ===== -->
+    <section class="view active" id="view-home" aria-label="Home">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="pill">Career Guidance and Information Portal</span>
+            <h1>Find the career that fits <span class="accent">you</span>.</h1>
+            <p class="lead">Discover your interests and skills, get personalised career recommendations, follow step-by-step roadmaps and learn with curated courses — all in one place.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" data-go="assessment">Take the Career Assessment</button>
+              <button class="btn btn-light" data-go="careers">Explore Careers</button>
+            </div>
+            <ul class="hero-points">
+              <li>✔ Free &amp; private — data stays in your browser</li>
+              <li>✔ 12 in-demand careers with roadmaps</li>
+            </ul>
+          </div>
+          <div class="hero-card" aria-hidden="true">
+            <div class="hc-row"><span class="hc-ico">💻</span><div><strong>Software Developer</strong><small>92% match</small></div></div>
+            <div class="bar"><span style="width:92%"></span></div>
+            <div class="hc-row"><span class="hc-ico">📊</span><div><strong>Data Scientist</strong><small>81% match</small></div></div>
+            <div class="bar"><span style="width:81%"></span></div>
+            <div class="hc-row"><span class="hc-ico">🛡️</span><div><strong>Cybersecurity Analyst</strong><small>68% match</small></div></div>
+            <div class="bar"><span style="width:68%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-row" id="homeStats"><div class="stat"><b>12</b><span>Careers</span></div><div class="stat"><b>36</b><span>Courses</span></div><div class="stat"><b>7</b><span>Categories</span></div><div class="stat"><b>0</b><span>Saved by you</span></div></div>
+
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Four simple steps from confusion to a clear plan.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card step-card"><span class="step-no">1</span><h3>Tell us about you</h3><p>Pick your interests, skills and preferred way of working in the assessment.</p></article>
+          <article class="card step-card"><span class="step-no">2</span><h3>Get recommendations</h3><p>See your best-matching careers ranked by a match percentage.</p></article>
+          <article class="card step-card"><span class="step-no">3</span><h3>Follow a roadmap</h3><p>Open any career to view its roadmap and tick off each step as you go.</p></article>
+          <article class="card step-card"><span class="step-no">4</span><h3>Learn &amp; track</h3><p>Use curated courses and track everything on your student dashboard.</p></article>
+        </div>
+
+        <div class="section-head">
+          <h2>Featured careers</h2>
+          <p>Popular paths for engineering students.</p>
+        </div>
+        <div class="grid grid-3" id="featuredCareers"><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">💻</span><button class="fav-btn" data-fav="software-developer" aria-pressed="false" aria-label="Save Software Developer">🤍 Save</button></div><h3>Software Developer</h3><div class="tag-row"><span class="tag">Software</span><span class="tag green">Demand: Very High</span></div><p class="summary">Design, build and maintain software applications, websites and apps used by millions of people.</p><p class="cc-meta">💰 ₹4 – ₹20 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="software-developer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">📊</span><button class="fav-btn" data-fav="data-scientist" aria-pressed="false" aria-label="Save Data Scientist">🤍 Save</button></div><h3>Data Scientist</h3><div class="tag-row"><span class="tag">Data &amp; AI</span><span class="tag green">Demand: Very High</span></div><p class="summary">Collect and analyse data to find patterns, build predictive models and help organisations make decisions.</p><p class="cc-meta">💰 ₹6 – ₹28 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="data-scientist">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🤖</span><button class="fav-btn" data-fav="ai-ml-engineer" aria-pressed="false" aria-label="Save AI / ML Engineer">🤍 Save</button></div><h3>AI / ML Engineer</h3><div class="tag-row"><span class="tag">Data &amp; AI</span><span class="tag green">Demand: Very High</span></div><p class="summary">Create intelligent systems that learn from data — from recommendation engines to chatbots and vision systems.</p><p class="cc-meta">💰 ₹7 – ₹35 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="ai-ml-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🛡️</span><button class="fav-btn" data-fav="cybersecurity-analyst" aria-pressed="false" aria-label="Save Cybersecurity Analyst">🤍 Save</button></div><h3>Cybersecurity Analyst</h3><div class="tag-row"><span class="tag">Security</span><span class="tag green">Demand: Very High</span></div><p class="summary">Protect systems, networks and data from cyber attacks by monitoring, testing and responding to threats.</p><p class="cc-meta">💰 ₹5 – ₹24 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="cybersecurity-analyst">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🎨</span><button class="fav-btn" data-fav="ui-ux-designer" aria-pressed="false" aria-label="Save UI/UX Designer">🤍 Save</button></div><h3>UI/UX Designer</h3><div class="tag-row"><span class="tag">Design</span><span class="tag ">Demand: High</span></div><p class="summary">Design easy and attractive interfaces by researching users, creating wireframes and testing prototypes.</p><p class="cc-meta">💰 ₹4 – ₹22 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="ui-ux-designer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">☁️</span><button class="fav-btn" data-fav="cloud-devops-engineer" aria-pressed="false" aria-label="Save Cloud &amp; DevOps Engineer">🤍 Save</button></div><h3>Cloud &amp; DevOps Engineer</h3><div class="tag-row"><span class="tag">Cloud &amp; Systems</span><span class="tag green">Demand: Very High</span></div><p class="summary">Build and automate cloud infrastructure so applications can be deployed quickly, reliably and securely.</p><p class="cc-meta">💰 ₹5 – ₹26 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="cloud-devops-engineer">View details &amp; roadmap</button></div></article></div>
+        <div class="center"><button class="btn btn-outline" data-go="careers">View all careers →</button></div>
+      </div>
+    </section>
+
+    <!-- ===== GUIDANCE ===== -->
+    <section class="view" id="view-guidance" aria-label="Career guidance">
+      <div class="page-head">
+        <div class="container">
+          <h1>Career Guidance</h1>
+          <p>A simple framework to help you decide what to do after (and during) your engineering degree.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>🧭 The 4-step approach</h3>
+            <ol class="plain-list">
+              <li><strong>Know yourself.</strong> List what you enjoy, what you are good at and what matters to you (money, stability, creativity, impact).</li>
+              <li><strong>Explore options.</strong> Read about different careers, their daily work, salary range and demand.</li>
+              <li><strong>Make a plan.</strong> Choose one or two careers and follow their roadmap semester by semester.</li>
+              <li><strong>Take action.</strong> Build projects, join clubs, do internships and review your plan every six months.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>💡 Tips for 2nd-year students</h3>
+            <ul class="plain-list">
+              <li>Strengthen fundamentals: maths, programming, core subjects.</li>
+              <li>Build 2–3 small projects and put them on GitHub.</li>
+              <li>Apply for summer internships and workshops.</li>
+              <li>Join a technical club or hackathon team.</li>
+              <li>Improve communication — it matters in every career.</li>
+              <li>Learn one new skill every semester.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <h2>Where does your branch lead?</h2>
+          <p>Pick your branch to see related career categories.</p>
+        </div>
+        <div class="grid grid-3" id="branchCards">
+          <article class="card branch">
+            <h3>💻 CSE / IT</h3>
+            <p>Software, data, AI, security and cloud careers fit naturally.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Software">Software</button><button class="btn btn-small btn-outline" data-cat="Data &amp; AI">Data &amp; AI</button><button class="btn btn-small btn-outline" data-cat="Security">Security</button></div>
+          </article>
+          <article class="card branch">
+            <h3>🔌 ECE / EEE</h3>
+            <p>Embedded, IoT, electronics design and also software roles.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Core Engineering">Core Engg</button><button class="btn btn-small btn-outline" data-cat="Cloud &amp; Systems">Cloud &amp; Systems</button></div>
+          </article>
+          <article class="card branch">
+            <h3>⚙️ Mechanical / Civil / Biomedical</h3>
+            <p>Design, structures, healthcare technology and management.</p>
+            <div class="btn-row"><button class="btn btn-small btn-outline" data-cat="Core Engineering">Core Engg</button><button class="btn btn-small btn-outline" data-cat="Management">Management</button></div>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq">
+          <details><summary>I don't know what I like. Where do I start?</summary><p>Take the career assessment on this portal. It uses your interests and skills to suggest careers. Then read the details of the top matches and try a free beginner course for each.</p></details>
+          <details><summary>Should I choose a core or an IT career?</summary><p>Choose based on interest, not trends. Core careers reward deep fundamentals; IT careers offer many entry points. Skills like programming and data analysis help in both.</p></details>
+          <details><summary>Are the salary figures exact?</summary><p>No. Salaries here are sample approximate ranges for learning purposes only. Real offers depend on company, city, skills and experience.</p></details>
+          <details><summary>When should I start preparing?</summary><p>Now. Second year is ideal: you know the basics, still have time to build projects and can apply for internships next year.</p></details>
+          <details><summary>Where is my data stored?</summary><p>Only in your own browser (localStorage). Nothing is sent to a server. Clearing site data or using the Reset button on the dashboard removes it.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ASSESSMENT ===== -->
+    <section class="view" id="view-assessment" aria-label="Career assessment">
+      <div class="page-head">
+        <div class="container">
+          <h1>Career Assessment</h1>
+          <p>Select your interests and skills to get personalised career recommendations.</p>
+        </div>
+      </div>
+      <div class="container">
+        <form id="assessForm" class="card form-card" novalidate="">
+          <div class="form-grid">
+            <div class="field">
+              <label for="nameInput">Your name</label>
+              <input type="text" id="nameInput" maxlength="40" placeholder="e.g. Aarav" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="eduSelect">Current level</label>
+              <select id="eduSelect">
+                <option value="1st Year">1st Year B.E./B.Tech</option>
+                <option value="2nd Year" selected="">2nd Year B.E./B.Tech</option>
+                <option value="3rd Year">3rd Year B.E./B.Tech</option>
+                <option value="Final Year">Final Year B.E./B.Tech</option>
+                <option value="Diploma">Diploma</option>
+                <option value="12th">12th Standard</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>1. What interests you? <small>(select all that apply)</small></legend>
+            <div class="chips" id="interestChips"><button type="button" class="chip" data-chip="interest" data-value="Technology" aria-pressed="false">Technology</button><button type="button" class="chip" data-chip="interest" data-value="Data &amp; Numbers" aria-pressed="false">Data &amp; Numbers</button><button type="button" class="chip" data-chip="interest" data-value="Design &amp; Creativity" aria-pressed="false">Design &amp; Creativity</button><button type="button" class="chip" data-chip="interest" data-value="Healthcare" aria-pressed="false">Healthcare</button><button type="button" class="chip" data-chip="interest" data-value="Business" aria-pressed="false">Business</button><button type="button" class="chip" data-chip="interest" data-value="Problem Solving" aria-pressed="false">Problem Solving</button><button type="button" class="chip" data-chip="interest" data-value="Research" aria-pressed="false">Research</button><button type="button" class="chip" data-chip="interest" data-value="Building Things" aria-pressed="false">Building Things</button><button type="button" class="chip" data-chip="interest" data-value="Security" aria-pressed="false">Security</button><button type="button" class="chip" data-chip="interest" data-value="Communication" aria-pressed="false">Communication</button><button type="button" class="chip" data-chip="interest" data-value="Environment" aria-pressed="false">Environment</button><button type="button" class="chip" data-chip="interest" data-value="Automation" aria-pressed="false">Automation</button></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>2. What are your skills / strengths? <small>(select all that apply)</small></legend>
+            <div class="chips" id="skillChips"><button type="button" class="chip" data-chip="skill" data-value="Programming" aria-pressed="false">Programming</button><button type="button" class="chip" data-chip="skill" data-value="Mathematics" aria-pressed="false">Mathematics</button><button type="button" class="chip" data-chip="skill" data-value="Communication" aria-pressed="false">Communication</button><button type="button" class="chip" data-chip="skill" data-value="Design Sense" aria-pressed="false">Design Sense</button><button type="button" class="chip" data-chip="skill" data-value="Logical Thinking" aria-pressed="false">Logical Thinking</button><button type="button" class="chip" data-chip="skill" data-value="Leadership" aria-pressed="false">Leadership</button><button type="button" class="chip" data-chip="skill" data-value="Writing" aria-pressed="false">Writing</button><button type="button" class="chip" data-chip="skill" data-value="Data Analysis" aria-pressed="false">Data Analysis</button><button type="button" class="chip" data-chip="skill" data-value="Electronics" aria-pressed="false">Electronics</button><button type="button" class="chip" data-chip="skill" data-value="Creativity" aria-pressed="false">Creativity</button><button type="button" class="chip" data-chip="skill" data-value="Teamwork" aria-pressed="false">Teamwork</button><button type="button" class="chip" data-chip="skill" data-value="Networking" aria-pressed="false">Networking</button></div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>3. Which kind of work would you enjoy most?</legend>
+            <div class="radio-grid" id="styleOptions"><label class="radio-card"><input type="radio" name="style" value="build"><span>🛠️ Building &amp; coding things</span></label><label class="radio-card"><input type="radio" name="style" value="analyse"><span>🔍 Analysing &amp; researching</span></label><label class="radio-card"><input type="radio" name="style" value="design"><span>🎨 Designing &amp; creating</span></label><label class="radio-card"><input type="radio" name="style" value="lead"><span>🤝 Managing &amp; leading people</span></label></div>
+          </fieldset>
+
+          
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary">Get My Recommendations</button>
+            <button type="button" class="btn btn-outline" id="assessReset">Clear Selection</button>
+            <button type="button" class="btn btn-light" id="assessDemo">Try Demo Student</button>
+          </div>
+        </form>
+
+        <div id="assessResults" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== CAREERS ===== -->
+    <section class="view" id="view-careers" aria-label="Careers">
+      <div class="page-head">
+        <div class="container">
+          <h1>Explore Careers</h1>
+          <p>Search, filter and save the careers you like.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="card filter-bar">
+          <div class="field grow">
+            <label for="searchInput">Search</label>
+            <input type="search" id="searchInput" placeholder="Search by title, skill or tool…">
+          </div>
+          <div class="field">
+            <label for="catFilter">Category</label>
+            <select id="catFilter"><option value="all">All categories</option><option value="Cloud &amp; Systems">Cloud &amp; Systems</option><option value="Core Engineering">Core Engineering</option><option value="Data &amp; AI">Data &amp; AI</option><option value="Design">Design</option><option value="Management">Management</option><option value="Security">Security</option><option value="Software">Software</option></select>
+          </div>
+          <div class="field">
+            <label for="demandFilter">Demand</label>
+            <select id="demandFilter">
+              <option value="all">Any demand</option>
+              <option value="Very High">Very High</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sortSelect">Sort by</label>
+            <select id="sortSelect">
+              <option value="name">Name (A–Z)</option>
+              <option value="demand">Demand (high → low)</option>
+              <option value="salary">Salary (high → low)</option>
+            </select>
+          </div>
+          <label class="check-inline"><input type="checkbox" id="savedOnly"> Saved only</label>
+          <button class="btn btn-outline btn-small" id="clearFilters" type="button">Clear</button>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite">Showing 12 of 12 careers</p>
+        <div class="grid grid-3" id="careerGrid"><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🤖</span><button class="fav-btn" data-fav="ai-ml-engineer" aria-pressed="false" aria-label="Save AI / ML Engineer">🤍 Save</button></div><h3>AI / ML Engineer</h3><div class="tag-row"><span class="tag">Data &amp; AI</span><span class="tag green">Demand: Very High</span></div><p class="summary">Create intelligent systems that learn from data — from recommendation engines to chatbots and vision systems.</p><p class="cc-meta">💰 ₹7 – ₹35 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="ai-ml-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🩺</span><button class="fav-btn" data-fav="biomedical-engineer" aria-pressed="false" aria-label="Save Biomedical Engineer">🤍 Save</button></div><h3>Biomedical Engineer</h3><div class="tag-row"><span class="tag">Core Engineering</span><span class="tag ">Demand: High</span></div><p class="summary">Develop medical devices, imaging systems and health-tech solutions that improve patient care.</p><p class="cc-meta">💰 ₹3 – ₹16 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="biomedical-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🏗️</span><button class="fav-btn" data-fav="civil-structural-engineer" aria-pressed="false" aria-label="Save Civil &amp; Structural Engineer">🤍 Save</button></div><h3>Civil &amp; Structural Engineer</h3><div class="tag-row"><span class="tag">Core Engineering</span><span class="tag amber">Demand: Medium</span></div><p class="summary">Plan, design and supervise buildings, bridges, roads and water systems that society depends on.</p><p class="cc-meta">💰 ₹3 – ₹14 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="civil-structural-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">☁️</span><button class="fav-btn" data-fav="cloud-devops-engineer" aria-pressed="false" aria-label="Save Cloud &amp; DevOps Engineer">🤍 Save</button></div><h3>Cloud &amp; DevOps Engineer</h3><div class="tag-row"><span class="tag">Cloud &amp; Systems</span><span class="tag green">Demand: Very High</span></div><p class="summary">Build and automate cloud infrastructure so applications can be deployed quickly, reliably and securely.</p><p class="cc-meta">💰 ₹5 – ₹26 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="cloud-devops-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🛡️</span><button class="fav-btn" data-fav="cybersecurity-analyst" aria-pressed="false" aria-label="Save Cybersecurity Analyst">🤍 Save</button></div><h3>Cybersecurity Analyst</h3><div class="tag-row"><span class="tag">Security</span><span class="tag green">Demand: Very High</span></div><p class="summary">Protect systems, networks and data from cyber attacks by monitoring, testing and responding to threats.</p><p class="cc-meta">💰 ₹5 – ₹24 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="cybersecurity-analyst">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">📊</span><button class="fav-btn" data-fav="data-scientist" aria-pressed="false" aria-label="Save Data Scientist">🤍 Save</button></div><h3>Data Scientist</h3><div class="tag-row"><span class="tag">Data &amp; AI</span><span class="tag green">Demand: Very High</span></div><p class="summary">Collect and analyse data to find patterns, build predictive models and help organisations make decisions.</p><p class="cc-meta">💰 ₹6 – ₹28 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="data-scientist">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🔌</span><button class="fav-btn" data-fav="embedded-engineer" aria-pressed="false" aria-label="Save Embedded Systems Engineer">🤍 Save</button></div><h3>Embedded Systems Engineer</h3><div class="tag-row"><span class="tag">Core Engineering</span><span class="tag ">Demand: High</span></div><p class="summary">Program microcontrollers and design electronics found in cars, appliances, robots and IoT devices.</p><p class="cc-meta">💰 ₹4 – ₹18 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="embedded-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">⚙️</span><button class="fav-btn" data-fav="mechanical-design-engineer" aria-pressed="false" aria-label="Save Mechanical Design Engineer">🤍 Save</button></div><h3>Mechanical Design Engineer</h3><div class="tag-row"><span class="tag">Core Engineering</span><span class="tag amber">Demand: Medium</span></div><p class="summary">Design and improve machines, vehicles and products using CAD software and engineering principles.</p><p class="cc-meta">💰 ₹3 – ₹14 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="mechanical-design-engineer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">📋</span><button class="fav-btn" data-fav="product-manager" aria-pressed="false" aria-label="Save Product Manager">🤍 Save</button></div><h3>Product Manager</h3><div class="tag-row"><span class="tag">Management</span><span class="tag ">Demand: High</span></div><p class="summary">Decide what to build and why — connecting users, designers, developers and business goals.</p><p class="cc-meta">💰 ₹8 – ₹40 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="product-manager">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">💻</span><button class="fav-btn" data-fav="software-developer" aria-pressed="false" aria-label="Save Software Developer">🤍 Save</button></div><h3>Software Developer</h3><div class="tag-row"><span class="tag">Software</span><span class="tag green">Demand: Very High</span></div><p class="summary">Design, build and maintain software applications, websites and apps used by millions of people.</p><p class="cc-meta">💰 ₹4 – ₹20 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="software-developer">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🚀</span><button class="fav-btn" data-fav="technical-entrepreneur" aria-pressed="false" aria-label="Save Technical Entrepreneur">🤍 Save</button></div><h3>Technical Entrepreneur</h3><div class="tag-row"><span class="tag">Management</span><span class="tag amber">Demand: Medium</span></div><p class="summary">Start your own venture that solves a real problem using technology and business skills.</p><p class="cc-meta">💰 Varies widely (₹0 – ₹50+ LPA)</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="technical-entrepreneur">View details &amp; roadmap</button></div></article><article class="card career-card"><div class="cc-top"><span class="cc-icon" aria-hidden="true">🎨</span><button class="fav-btn" data-fav="ui-ux-designer" aria-pressed="false" aria-label="Save UI/UX Designer">🤍 Save</button></div><h3>UI/UX Designer</h3><div class="tag-row"><span class="tag">Design</span><span class="tag ">Demand: High</span></div><p class="summary">Design easy and attractive interfaces by researching users, creating wireframes and testing prototypes.</p><p class="cc-meta">💰 ₹4 – ₹22 LPA</p><div class="cc-actions"><button class="btn btn-primary btn-small" data-open="ui-ux-designer">View details &amp; roadmap</button></div></article></div>
+      </div>
+    </section>
+
+    <!-- ===== LEARNING RESOURCES ===== -->
+    <section class="view" id="view-resources" aria-label="Courses and learning resources">
+      <div class="page-head">
+        <div class="container">
+          <h1>Courses &amp; Learning Resources</h1>
+          <p>Suggested courses for every career. Links open the learning platform's website.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="card filter-bar">
+          <div class="field grow">
+            <label for="resSearch">Search courses</label>
+            <input type="search" id="resSearch" placeholder="e.g. Python, security, design…">
+          </div>
+          <div class="field">
+            <label for="resLevel">Level</label>
+            <select id="resLevel">
+              <option value="all">All levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+          <label class="check-inline"><input type="checkbox" id="resFree"> Free only</label>
+        </div>
+        <p class="result-count" id="resCount" aria-live="polite">Showing 36 courses</p>
+        <div class="grid grid-3" id="resGrid"><article class="card res-card"><h3>CS50: Introduction to Computer Science</h3><div class="tag-row"><span class="tag">edX</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Software Developer</p><a class="btn btn-outline btn-small" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer">Open edX ↗</a></article><article class="card res-card"><h3>Responsive Web Design Certification</h3><div class="tag-row"><span class="tag">freeCodeCamp</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Software Developer</p><a class="btn btn-outline btn-small" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">Open freeCodeCamp ↗</a></article><article class="card res-card"><h3>Data Structures and Algorithms</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: Software Developer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Python for Everybody</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Data Scientist</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Intro to Machine Learning</h3><div class="tag-row"><span class="tag">Kaggle Learn</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Data Scientist</p><a class="btn btn-outline btn-small" href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer">Open Kaggle Learn ↗</a></article><article class="card res-card"><h3>Data Analytics Certificate</h3><div class="tag-row"><span class="tag">Google Career Certificates</span><span class="tag gray">Intermediate</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Data Scientist</p><a class="btn btn-outline btn-small" href="https://grow.google/certificates" target="_blank" rel="noopener noreferrer">Open Google Career Certificates ↗</a></article><article class="card res-card"><h3>Machine Learning Specialization</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Intermediate</span><span class="tag amber">Paid / audit</span></div><p>Useful for: AI / ML Engineer</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Intro to Deep Learning</h3><div class="tag-row"><span class="tag">Kaggle Learn</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: AI / ML Engineer</p><a class="btn btn-outline btn-small" href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer">Open Kaggle Learn ↗</a></article><article class="card res-card"><h3>Introduction to Machine Learning</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: AI / ML Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Pre-Security Learning Path</h3><div class="tag-row"><span class="tag">TryHackMe</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Cybersecurity Analyst</p><a class="btn btn-outline btn-small" href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer">Open TryHackMe ↗</a></article><article class="card res-card"><h3>Introduction to Cybersecurity</h3><div class="tag-row"><span class="tag">Cisco Networking Academy</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Cybersecurity Analyst</p><a class="btn btn-outline btn-small" href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">Open Cisco Networking Academy ↗</a></article><article class="card res-card"><h3>Google Cybersecurity Certificate</h3><div class="tag-row"><span class="tag">Google Career Certificates</span><span class="tag gray">Intermediate</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Cybersecurity Analyst</p><a class="btn btn-outline btn-small" href="https://grow.google/certificates" target="_blank" rel="noopener noreferrer">Open Google Career Certificates ↗</a></article><article class="card res-card"><h3>UX Design Fundamentals</h3><div class="tag-row"><span class="tag">Interaction Design Foundation</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: UI/UX Designer</p><a class="btn btn-outline btn-small" href="https://www.interaction-design.org/" target="_blank" rel="noopener noreferrer">Open Interaction Design Foundation ↗</a></article><article class="card res-card"><h3>Google UX Design Certificate</h3><div class="tag-row"><span class="tag">Google Career Certificates</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: UI/UX Designer</p><a class="btn btn-outline btn-small" href="https://grow.google/certificates" target="_blank" rel="noopener noreferrer">Open Google Career Certificates ↗</a></article><article class="card res-card"><h3>Learn Web Design Basics</h3><div class="tag-row"><span class="tag">MDN Web Docs</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: UI/UX Designer</p><a class="btn btn-outline btn-small" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">Open MDN Web Docs ↗</a></article><article class="card res-card"><h3>AWS Cloud Practitioner Essentials</h3><div class="tag-row"><span class="tag">AWS Skill Builder</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Cloud &amp; DevOps Engineer</p><a class="btn btn-outline btn-small" href="https://skillbuilder.aws/" target="_blank" rel="noopener noreferrer">Open AWS Skill Builder ↗</a></article><article class="card res-card"><h3>DevOps Roadmap</h3><div class="tag-row"><span class="tag">roadmap.sh</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Cloud &amp; DevOps Engineer</p><a class="btn btn-outline btn-small" href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer">Open roadmap.sh ↗</a></article><article class="card res-card"><h3>Google Cloud Fundamentals</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Intermediate</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Cloud &amp; DevOps Engineer</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Embedded System Design</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: Embedded Systems Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Getting Started with Arduino</h3><div class="tag-row"><span class="tag">Arduino Docs</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Embedded Systems Engineer</p><a class="btn btn-outline btn-small" href="https://docs.arduino.cc/" target="_blank" rel="noopener noreferrer">Open Arduino Docs ↗</a></article><article class="card res-card"><h3>Digital Systems</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Embedded Systems Engineer</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Engineering Mechanics</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Mechanical Design Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Computer Aided Design</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: Mechanical Design Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Introduction to CAD Design</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Mechanical Design Engineer</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Structural Analysis</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: Civil &amp; Structural Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Building Construction</h3><div class="tag-row"><span class="tag">SWAYAM</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Civil &amp; Structural Engineer</p><a class="btn btn-outline btn-small" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">Open SWAYAM ↗</a></article><article class="card res-card"><h3>BIM Fundamentals</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Intermediate</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Civil &amp; Structural Engineer</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Biomedical Signal Processing</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Intermediate</span><span class="tag green">Free</span></div><p>Useful for: Biomedical Engineer</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Introduction to Biomedical Instrumentation</h3><div class="tag-row"><span class="tag">SWAYAM</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Biomedical Engineer</p><a class="btn btn-outline btn-small" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">Open SWAYAM ↗</a></article><article class="card res-card"><h3>Fundamentals of Biomedical Engineering</h3><div class="tag-row"><span class="tag">edX</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Biomedical Engineer</p><a class="btn btn-outline btn-small" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer">Open edX ↗</a></article><article class="card res-card"><h3>Digital Product Management</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Product Manager</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Project Management Certificate</h3><div class="tag-row"><span class="tag">Google Career Certificates</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Product Manager</p><a class="btn btn-outline btn-small" href="https://grow.google/certificates" target="_blank" rel="noopener noreferrer">Open Google Career Certificates ↗</a></article><article class="card res-card"><h3>Product Management Basics</h3><div class="tag-row"><span class="tag">edX</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Product Manager</p><a class="btn btn-outline btn-small" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer">Open edX ↗</a></article><article class="card res-card"><h3>Entrepreneurship Specialization</h3><div class="tag-row"><span class="tag">Coursera</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Technical Entrepreneur</p><a class="btn btn-outline btn-small" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">Open Coursera ↗</a></article><article class="card res-card"><h3>Entrepreneurship</h3><div class="tag-row"><span class="tag">NPTEL</span><span class="tag gray">Beginner</span><span class="tag green">Free</span></div><p>Useful for: Technical Entrepreneur</p><a class="btn btn-outline btn-small" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL ↗</a></article><article class="card res-card"><h3>Startup Fundamentals</h3><div class="tag-row"><span class="tag">edX</span><span class="tag gray">Beginner</span><span class="tag amber">Paid / audit</span></div><p>Useful for: Technical Entrepreneur</p><a class="btn btn-outline btn-small" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer">Open edX ↗</a></article></div>
+
+        <div class="section-head">
+          <h2>Useful free platforms</h2>
+          <p>Bookmark these for learning throughout your degree.</p>
+        </div>
+        <div class="grid grid-4" id="platformGrid"><a class="card platform-card" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">🏛️</div><strong>NPTEL</strong><span>Free IIT/IISc engineering courses</span></a><a class="card platform-card" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">🇮🇳</div><strong>SWAYAM</strong><span>Free government online courses</span></a><a class="card platform-card" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">💻</div><strong>freeCodeCamp</strong><span>Free coding and web development</span></a><a class="card platform-card" href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">🗺️</div><strong>roadmap.sh</strong><span>Visual developer roadmaps</span></a><a class="card platform-card" href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">📈</div><strong>Kaggle Learn</strong><span>Free data science micro-courses</span></a><a class="card platform-card" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">📚</div><strong>Khan Academy</strong><span>Maths and science basics</span></a><a class="card platform-card" href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">🎓</div><strong>Coursera</strong><span>University courses (audit free)</span></a><a class="card platform-card" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer"><div class="p-ico" aria-hidden="true">🌐</div><strong>MDN Web Docs</strong><span>Best web technology reference</span></a></div>
+      </div>
+    </section>
+
+    <!-- ===== DASHBOARD ===== -->
+    <section class="view" id="view-dashboard" aria-label="Student dashboard">
+      <div class="page-head">
+        <div class="container">
+          <h1>Student Dashboard</h1>
+          <p id="dashWelcome">Welcome back, <strong>Student</strong>! Here is your profile, saved careers and progress.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="stats-row" id="dashStats"><div class="stat"><b>0</b><span>Saved careers</span></div><div class="stat"><b>0</b><span>Assessment taken</span></div><div class="stat"><b>0</b><span>Roadmap steps done</span></div><div class="stat"><b>0%</b><span>Overall progress</span></div></div>
+
+        <div class="grid grid-2 dash-grid">
+          <article class="card">
+            <h3>👤 Student profile</h3>
+            <form id="profileForm" novalidate="">
+              <div class="field"><label for="pName">Name</label><input type="text" id="pName" maxlength="40"></div>
+              <div class="field"><label for="pBranch">Branch</label>
+                <select id="pBranch">
+                  <option value="">Select branch</option>
+                  <option>Computer Science / IT</option>
+                  <option>Electronics &amp; Communication</option>
+                  <option>Electrical</option>
+                  <option>Mechanical</option>
+                  <option>Civil</option>
+                  <option>Biomedical</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="pYear">Year</label>
+                <select id="pYear">
+                  <option value="">Select year</option>
+                  <option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>Final Year</option>
+                </select>
+              </div>
+              <div class="field"><label for="pGoal">Career goal</label><input type="text" id="pGoal" maxlength="80" placeholder="e.g. Get a software internship"></div>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary btn-small">Save Profile</button>
+                <button type="button" class="btn btn-light btn-small" id="loadDemo">Load Demo Student</button>
+              </div>
+            </form>
+          </article>
+
+          <article class="card">
+            <h3>🎯 Your top recommendations</h3>
+            <div id="dashRecs"><p>You have not taken the assessment yet.</p><button class="btn btn-primary btn-small" data-go="assessment">Take the assessment</button></div>
+          </article>
+        </div>
+
+        <div class="section-head"><h2>❤️ Saved careers &amp; roadmap progress</h2></div>
+        <div class="grid grid-2" id="dashSaved"><div class="empty">You have no saved careers yet. Browse <a href="https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/#careers">careers</a> and tap “Save”.</div></div>
+
+        <div class="center danger-zone">
+          <button class="btn btn-danger btn-small" id="resetAll" type="button">Reset all saved data</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Career Guidance and Information Portal</strong>
+        <p>2nd-year engineering mini project · Built with HTML5, CSS3 &amp; JavaScript</p>
+      </div>
+      <p class="small">Career data, salaries and courses are sample information for learning purposes. © <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  <!-- ===== CAREER DETAILS MODAL ===== -->
+  
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  
+
+
+</body></html>
+------MultipartBoundary--IK9TOcSymAW1DTQw4nLPTIUrKAiNpJBsmaBbGfMu81----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://hidden-glitter-2763.rakeshmuruli8431.workers.dev/style.css
+
+@charset "utf-8";
+
+:root { --blue-900: #0b2a6f; --blue-800: #1e3a8a; --blue-700: #1d4ed8; --blue-600: #2563eb; --blue-500: #3b82f6; --blue-200: #bfdbfe; --blue-100: #dbeafe; --blue-50: #eff6ff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --white: #ffffff; --green: #15803d; --green-bg: #dcfce7; --amber: #b45309; --amber-bg: #fef3c7; --red: #dc2626; --radius: 16px; --shadow: 0 10px 30px rgba(29, 78, 216, 0.10); --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06); }
+
+*, ::before, ::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0px; font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--blue-50); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+
+h1, h2, h3, h4 { line-height: 1.25; margin: 0px 0px 0.5rem; color: var(--blue-900); }
+
+h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); }
+
+h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+
+h3 { font-size: 1.15rem; }
+
+p { margin: 0px 0px 0.8rem; }
+
+a { color: var(--blue-700); }
+
+img, svg { max-width: 100%; }
+
+.container { width: 100%; max-width: 1140px; margin: 0px auto; padding: 0px 1.25rem; }
+
+.center { text-align: center; margin: 1.5rem 0px; }
+
+.small { font-size: 0.85rem; color: var(--muted); }
+
+.skip-link { position: absolute; left: -999px; top: 0px; background: var(--blue-700); color: rgb(255, 255, 255); padding: 0.6rem 1rem; z-index: 200; border-radius: 0px 0px 8px; }
+
+.skip-link:focus { left: 0px; }
+
+:focus-visible { outline: 3px solid var(--blue-500); outline-offset: 2px; }
+
+.site-header { position: sticky; top: 0px; z-index: 100; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--blue-900); font-size: 1.25rem; }
+
+.brand strong { color: var(--blue-600); }
+
+.brand-logo { width: 38px; height: 38px; display: grid; place-items: center; background: var(--blue-700); border-radius: 10px; font-size: 1.2rem; }
+
+.nav { display: flex; gap: 0.25rem; align-items: center; }
+
+.nav a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 0.95rem; padding: 0.5rem 0.85rem; border-radius: 999px; transition: background 0.2s, color 0.2s; }
+
+.nav a:hover { background: var(--blue-50); color: var(--blue-700); }
+
+.nav a.active { background: var(--blue-700); color: rgb(255, 255, 255); }
+
+.badge { display: inline-block; min-width: 1.35rem; padding: 0px 0.4rem; text-align: center; background: var(--blue-100); color: var(--blue-800); border-radius: 999px; font-size: 0.75rem; line-height: 1.35rem; }
+
+.nav a.active .badge { background: rgb(255, 255, 255); color: var(--blue-700); }
+
+.nav-toggle { display: none; background: none; border: 0px; padding: 0.5rem; cursor: pointer; }
+
+.nav-toggle span { display: block; width: 24px; height: 3px; background: var(--blue-800); margin: 5px 0px; border-radius: 2px; transition: transform 0.25s, opacity 0.25s; }
+
+.nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+
+.nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+
+.nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+.view { display: none; padding-bottom: 3rem; animation: 0.3s ease 0s 1 normal none running fade; }
+
+.view.active { display: block; }
+
+@keyframes fade { 
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: none; }
+}
+
+.page-head { background: linear-gradient(135deg, var(--blue-800), var(--blue-600)); color: rgb(255, 255, 255); padding: 2.5rem 0px; margin-bottom: 2rem; }
+
+.page-head h1 { color: rgb(255, 255, 255); margin-bottom: 0.3rem; }
+
+.page-head p { color: var(--blue-100); margin: 0px; font-size: 1.05rem; }
+
+.section-head { margin: 2.5rem 0px 1rem; }
+
+.section-head p { color: var(--muted); }
+
+.hero { background: radial-gradient(1200px 500px at 85% -10%, rgba(255,255,255,.18), transparent),
+              linear-gradient(135deg, var(--blue-900), var(--blue-700) 60%, var(--blue-500)); color: rgb(255, 255, 255); padding: 4rem 0px 5rem; }
+
+.hero-inner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.5rem; align-items: center; }
+
+.hero h1 { color: rgb(255, 255, 255); margin: 0.8rem 0px 1rem; }
+
+.hero .accent { color: rgb(147, 197, 253); }
+
+.lead { font-size: 1.12rem; color: var(--blue-100); max-width: 560px; }
+
+.pill { display: inline-block; background: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255, 255, 255, 0.3); padding: 0.3rem 0.9rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+
+.hero-points { list-style: none; padding: 0px; margin: 1.5rem 0px 0px; color: var(--blue-100); font-size: 0.95rem; }
+
+.hero-card { background: rgb(255, 255, 255); color: var(--ink); border-radius: 20px; padding: 1.5rem; box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px; }
+
+.hc-row { display: flex; align-items: center; gap: 0.8rem; margin-top: 0.6rem; }
+
+.hc-row:first-child { margin-top: 0px; }
+
+.hc-row small { display: block; color: var(--muted); }
+
+.hc-ico { width: 44px; height: 44px; display: grid; place-items: center; background: var(--blue-50); border-radius: 12px; font-size: 1.4rem; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; }
+
+.btn { font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 600; cursor: pointer; border-radius: 12px; padding: 0.75rem 1.3rem; border: 2px solid transparent; transition: transform 0.15s, box-shadow 0.2s, background 0.2s; text-decoration: none; display: inline-block; text-align: center; }
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn:active { transform: translateY(0px); }
+
+.btn-primary { background: var(--blue-600); color: rgb(255, 255, 255); box-shadow: rgba(37, 99, 235, 0.3) 0px 6px 16px; }
+
+.btn-primary:hover { background: var(--blue-700); }
+
+.btn-light { background: rgb(255, 255, 255); color: var(--blue-700); }
+
+.btn-light:hover { background: var(--blue-50); }
+
+.btn-outline { background: none; color: var(--blue-700); border-color: var(--blue-200); }
+
+.btn-outline:hover { background: var(--blue-50); border-color: var(--blue-500); }
+
+.btn-danger { background: rgb(255, 255, 255); color: var(--red); border-color: rgb(254, 202, 202); }
+
+.btn-danger:hover { background: rgb(254, 242, 242); }
+
+.btn-small { padding: 0.45rem 0.9rem; font-size: 0.9rem; border-radius: 10px; }
+
+.hero .btn-light { box-shadow: var(--shadow-sm); }
+
+.grid { display: grid; gap: 1.2rem; }
+
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+.card { background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem; box-shadow: var(--shadow-sm); }
+
+.card p { color: var(--muted); }
+
+.stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: -2.2rem; position: relative; z-index: 2; }
+
+.page-head + .container .stats-row { margin-top: 0px; }
+
+.stat { background: rgb(255, 255, 255); border-radius: var(--radius); padding: 1.1rem 1rem; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--line); }
+
+.stat b { display: block; font-size: 1.9rem; color: var(--blue-700); line-height: 1.1; }
+
+.stat span { color: var(--muted); font-size: 0.9rem; }
+
+.step-card { position: relative; }
+
+.step-no { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--blue-600); color: rgb(255, 255, 255); font-weight: 700; margin-bottom: 0.7rem; }
+
+.plain-list { padding-left: 1.2rem; margin: 0px; color: var(--muted); }
+
+.plain-list li { margin-bottom: 0.55rem; }
+
+.plain-list strong { color: var(--ink); }
+
+.career-card { display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; }
+
+.career-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+.cc-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.6rem; }
+
+.cc-icon { width: 52px; height: 52px; display: grid; place-items: center; font-size: 1.7rem; background: var(--blue-50); border-radius: 14px; }
+
+.career-card h3 { margin-bottom: 0.2rem; }
+
+.career-card .summary { flex: 1 1 0%; font-size: 0.95rem; }
+
+.tag-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.5rem 0px; }
+
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.15rem 0.65rem; border-radius: 999px; background: var(--blue-100); color: var(--blue-800); }
+
+.tag.green { background: var(--green-bg); color: var(--green); }
+
+.tag.amber { background: var(--amber-bg); color: var(--amber); }
+
+.tag.gray { background: rgb(241, 245, 249); color: var(--muted); }
+
+.cc-meta { font-size: 0.88rem; color: var(--muted); margin: 0.2rem 0px 0.8rem; }
+
+.cc-actions { display: flex; gap: 0.5rem; }
+
+.cc-actions .btn { flex: 1 1 0%; }
+
+.fav-btn { background: rgb(255, 255, 255); border: 2px solid var(--blue-200); color: var(--blue-700); border-radius: 10px; cursor: pointer; font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 600; padding: 0.45rem 0.8rem; transition: 0.2s; }
+
+.fav-btn:hover { background: var(--blue-50); }
+
+.fav-btn.saved { background: var(--blue-600); border-color: var(--blue-600); color: rgb(255, 255, 255); }
+
+.form-card { padding: 1.6rem; }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+.field { margin-bottom: 1.1rem; border: 0px; padding: 0px; min-width: 0px; }
+
+.field label, .field legend { display: block; font-weight: 700; color: var(--blue-900); margin-bottom: 0.45rem; padding: 0px; }
+
+.field legend small { font-weight: 400; color: var(--muted); }
+
+input[type="text"], input[type="search"], select { width: 100%; font: inherit; padding: 0.7rem 0.9rem; border: 2px solid var(--line); border-radius: 12px; background: rgb(255, 255, 255); color: var(--ink); }
+
+input[type="text"]:focus, input[type="search"]:focus, select:focus { border-color: var(--blue-500); outline: none; box-shadow: rgba(59, 130, 246, 0.15) 0px 0px 0px 4px; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+
+.chip { font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; padding: 0.5rem 1rem; border-radius: 999px; border: 2px solid var(--blue-200); background: rgb(255, 255, 255); color: var(--blue-800); font-weight: 600; font-size: 0.92rem; transition: 0.15s; }
+
+.chip:hover { background: var(--blue-50); }
+
+.chip[aria-pressed="true"] { background: var(--blue-600); border-color: var(--blue-600); color: rgb(255, 255, 255); }
+
+.chip[aria-pressed="true"]::before { content: "✓ "; }
+
+.radio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; }
+
+.radio-card { position: relative; }
+
+.radio-card input { position: absolute; opacity: 0; inset: 0px; cursor: pointer; }
+
+.radio-card span { display: block; padding: 0.9rem 1rem; border: 2px solid var(--line); border-radius: 12px; background: rgb(255, 255, 255); font-weight: 600; color: var(--muted); transition: 0.15s; }
+
+.radio-card input:checked + span { border-color: var(--blue-600); background: var(--blue-50); color: var(--blue-800); }
+
+.radio-card input:focus-visible + span { outline: 3px solid var(--blue-500); outline-offset: 2px; }
+
+.form-error { color: var(--red); font-weight: 600; margin: 0.5rem 0px; }
+
+.filter-bar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; margin-bottom: 1rem; }
+
+.filter-bar .field { margin: 0px; min-width: 160px; }
+
+.filter-bar .field.grow { flex: 1 1 240px; }
+
+.check-inline { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--blue-900); padding-bottom: 0.65rem; cursor: pointer; }
+
+.check-inline input { width: 18px; height: 18px; accent-color: var(--blue-600); }
+
+.result-count { color: var(--muted); font-weight: 600; margin: 0.5rem 0px 1rem; }
+
+.empty { text-align: center; padding: 2.5rem 1rem; color: var(--muted); grid-column: 1 / -1; background: rgb(255, 255, 255); border: 2px dashed var(--blue-200); border-radius: var(--radius); }
+
+.results-title { margin: 2rem 0px 1rem; }
+
+.result-card { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+
+.rank { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--blue-700); color: rgb(255, 255, 255); font-weight: 700; }
+
+.result-card h3 { margin-bottom: 0.15rem; }
+
+.result-card .why { font-size: 0.88rem; color: var(--muted); margin: 0.4rem 0px 0px; }
+
+.pct { font-size: 1.6rem; font-weight: 800; color: var(--blue-700); text-align: right; }
+
+.pct small { display: block; font-size: 0.75rem; font-weight: 600; color: var(--muted); }
+
+.result-actions { grid-column: 1 / -1; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+.bar { height: 10px; background: var(--blue-100); border-radius: 999px; overflow: hidden; margin: 0.35rem 0px 0.7rem; }
+
+.bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--blue-500), var(--blue-700)); border-radius: 999px; transition: width 0.6s; }
+
+.res-card { display: flex; flex-direction: column; }
+
+.res-card h3 { font-size: 1.02rem; }
+
+.res-card .btn { margin-top: auto; }
+
+.platform-card { text-decoration: none; color: inherit; text-align: center; transition: transform 0.2s, box-shadow 0.2s; display: block; }
+
+.platform-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+
+.platform-card .p-ico { font-size: 1.8rem; }
+
+.platform-card strong { display: block; color: var(--blue-800); }
+
+.platform-card span { font-size: 0.85rem; color: var(--muted); }
+
+.faq details { background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 0.7rem; }
+
+.faq summary { cursor: pointer; font-weight: 700; color: var(--blue-900); }
+
+.faq details[open] { border-color: var(--blue-200); box-shadow: var(--shadow-sm); }
+
+.faq details p { margin: 0.6rem 0px 0px; color: var(--muted); }
+
+.dash-grid { margin-top: 1.5rem; align-items: start; }
+
+.progress-card h3 { display: flex; gap: 0.5rem; align-items: center; }
+
+.progress-label { display: flex; justify-content: space-between; font-size: 0.88rem; color: var(--muted); }
+
+.mini-rec { display: flex; align-items: center; gap: 0.8rem; padding: 0.6rem 0px; border-bottom: 1px solid var(--line); }
+
+.mini-rec:last-child { border-bottom: 0px; }
+
+.mini-rec .grow { flex: 1 1 0%; }
+
+.mini-rec b { color: var(--blue-700); }
+
+.danger-zone { margin-top: 2.5rem; }
+
+.notice { background: var(--amber-bg); color: var(--amber); padding: 1rem; border-radius: 12px; }
+
+.modal[hidden] { display: none; }
+
+.modal { position: fixed; inset: 0px; z-index: 300; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+
+.modal-backdrop { position: absolute; inset: 0px; background: rgba(11, 42, 111, 0.55); }
+
+.modal-box { position: relative; background: rgb(255, 255, 255); border-radius: 20px; width: 100%; max-width: 760px; max-height: 92vh; overflow-y: auto; padding: 1.8rem; box-shadow: rgba(0, 0, 0, 0.35) 0px 30px 60px; animation: 0.25s ease 0s 1 normal none running pop; }
+
+@keyframes pop { 
+  0% { transform: scale(0.96); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+
+.modal-close { position: sticky; top: 0px; float: right; width: 38px; height: 38px; border-radius: 50%; border: 0px; background: var(--blue-50); color: var(--blue-800); font-size: 1.1rem; cursor: pointer; z-index: 2; }
+
+.modal-close:hover { background: var(--blue-100); }
+
+.m-head { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+
+.m-head .cc-icon { width: 64px; height: 64px; font-size: 2rem; }
+
+.m-head h2 { margin: 0px; }
+
+.facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; margin: 1rem 0px; }
+
+.fact { background: var(--blue-50); border-radius: 12px; padding: 0.7rem 0.9rem; }
+
+.fact small { display: block; color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.fact b { color: var(--blue-900); }
+
+.modal-box h3 { margin-top: 1.3rem; }
+
+.roadmap { list-style: none; padding: 0px; margin: 0.6rem 0px; position: relative; }
+
+.roadmap li { position: relative; padding: 0px 0px 1rem 2.6rem; }
+
+.roadmap li::before { content: ""; position: absolute; left: 13px; top: 28px; bottom: 0px; width: 2px; background: var(--blue-200); }
+
+.roadmap li:last-child::before { display: none; }
+
+.roadmap label { cursor: pointer; display: block; }
+
+.roadmap input { position: absolute; left: 3px; top: 3px; width: 22px; height: 22px; accent-color: var(--blue-600); cursor: pointer; }
+
+.roadmap .r-title { font-weight: 700; color: var(--blue-900); display: block; }
+
+.roadmap .r-desc { color: var(--muted); font-size: 0.92rem; display: block; }
+
+.roadmap li.done .r-title { text-decoration: line-through; color: var(--muted); }
+
+.course-row { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.7rem 0px; border-bottom: 1px solid var(--line); }
+
+.course-row:last-child { border-bottom: 0px; }
+
+.course-row small { color: var(--muted); display: block; }
+
+.m-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem; }
+
+.site-footer { background: var(--blue-900); color: var(--blue-100); padding: 1.8rem 0px; }
+
+.site-footer strong { color: rgb(255, 255, 255); }
+
+.site-footer p { margin: 0.2rem 0px 0px; color: var(--blue-200); }
+
+.footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
+
+.site-footer .small { color: var(--blue-200); max-width: 420px; }
+
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 30px); background: var(--blue-900); color: rgb(255, 255, 255); padding: 0.8rem 1.3rem; border-radius: 12px; opacity: 0; pointer-events: none; transition: 0.3s; z-index: 400; max-width: 90vw; text-align: center; }
+
+.toast.show { opacity: 1; transform: translate(-50%, 0px); }
+
+@media (max-width: 960px) {
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-card { max-width: 420px; }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle { display: block; }
+  .nav { position: absolute; top: 64px; left: 0px; right: 0px; background: rgb(255, 255, 255); flex-direction: column; align-items: stretch; padding: 0.6rem 1rem 1rem; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); display: none; }
+  .nav.open { display: flex; }
+  .nav a { padding: 0.8rem 1rem; border-radius: 10px; }
+  .grid-2, .grid-3, .grid-4, .form-grid, .radio-grid { grid-template-columns: 1fr; }
+  .hero { padding: 2.5rem 0px 4rem; }
+  .btn-row .btn { flex: 1 1 100%; }
+  .btn-row .btn-small { flex: 1 1 auto; }
+  .result-card { grid-template-columns: auto 1fr; }
+  .pct { grid-column: 1 / -1; text-align: left; }
+  .modal { padding: 0px; align-items: flex-end; }
+  .modal-box { border-radius: 20px 20px 0px 0px; max-height: 94vh; padding: 1.2rem; }
+  .facts { grid-template-columns: 1fr; }
+  .filter-bar .field { min-width: 100%; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 420px) {
+  .stats-row { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+  .stat b { font-size: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: auto ease 0s 1 normal none running none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+------MultipartBoundary--IK9TOcSymAW1DTQw4nLPTIUrKAiNpJBsmaBbGfMu81------
